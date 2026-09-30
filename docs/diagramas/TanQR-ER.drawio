@@ -1,497 +1,564 @@
 <?xml version='1.0' encoding='utf-8'?>
-<mxfile host="app.diagrams.net" modified="2026-09-30T00:00:00Z" type="device">
-  <diagram id="page0" name="01 · Modelo principal">
-    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="2225">
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Entidad - Relación" id="ER-TanQR">
+    <mxGraphModel page="1" pageWidth="1508" pageHeight="1727" grid="1" gridSize="10">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="heading" value="TanQR | 01 · Modelo principal" style="text;html=1;align=left;fontSize=28;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="20" width="1720" height="50" />
+        <mxCell id="title" value="TanQR | Entidad–Relación" style="text;html=1;fontFamily=Arial;fontColor=#000000;fontSize=26;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="40" width="1428.5" height="45" />
         </mxCell>
-        <mxCell id="legend" value="PostgreSQL 17 · Esquema del proyecto verificado con BD local · 2026-09-30&lt;br&gt;PK = clave primaria · FK = clave foránea · UQ = única · ? = admite NULL · 1 / 0..1 / 0..N = cardinalidad" style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="75" width="1720" height="50" />
+        <mxCell id="legend" value="PK: primaria · FK: foránea · UQ: única · ?: NULL&lt;br&gt;Cardinalidad junto a cada extremo" style="text;html=1;fontFamily=Arial;fontColor=#000000;fontSize=15;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="95" width="1428.5" height="48" />
         </mxCell>
-        <mxCell id="t0" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Departments&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="160" width="395" height="143" />
+        <mxCell id="n0" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Departments&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="174.2612" y="162.39991999999995" width="121.91760000000001" height="66.80016" />
         </mxCell>
-        <mxCell id="t1" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Employees&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Email&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  FullName&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="408" width="395" height="189" />
+        <mxCell id="n1" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Employees&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;DepartmentId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="413.00440000000003" y="301.20079999999996" width="134.4312" height="95.1984" />
         </mxCell>
-        <mxCell id="t2" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Vehicles&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  InternalCode&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Kind&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Make&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="702" width="395" height="189" />
+        <mxCell id="n2" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Vehicles&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;DepartmentId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40.001400000000004" y="301.20079999999996" width="134.4312" height="95.1984" />
         </mxCell>
-        <mxCell id="t3" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;FuelTypes&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="996" width="395" height="143" />
+        <mxCell id="n3" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;FuelTypes&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="644.1792" y="315.39991999999995" width="102.0816" height="66.80016" />
         </mxCell>
-        <mxCell id="t4" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Stations&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="1244" width="395" height="143" />
+        <mxCell id="n4" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Stations&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="797.6896" y="791.7999199999999" width="85.0608" height="66.80016" />
         </mxCell>
-        <mxCell id="t5" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Tanks&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  StationId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Balance&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Capacity&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="1492" width="395" height="212" />
+        <mxCell id="n5" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Tanks&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;FuelTypeId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;StationId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="883.3404" y="1044.1988000000001" width="121.7592" height="123.60239999999999" />
         </mxCell>
-        <mxCell id="t6" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;TicketSettings&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  MaxActiveTicketsPerVehicle&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Prefix&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ResetAnnually&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="475" y="160" width="395" height="166" />
+        <mxCell id="n6" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;FuelSchedules&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;DepartmentId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;EmployeeId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;FuelTypeId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;VehicleId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="291.2296" y="468.3983999999999" width="137.98080000000002" height="180.4032" />
         </mxCell>
-        <mxCell id="t7" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;TicketSequences&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Scope ?&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Last&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="475" y="431" width="395" height="120" />
+        <mxCell id="n7" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;FuelRequests&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;DepartmentId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;EmployeeId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;FuelTypeId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;ScheduleId ?&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;VehicleId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="313.00440000000003" y="720.8" width="134.4312" height="208.79999999999998" />
         </mxCell>
-        <mxCell id="t8" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;FuelSchedules&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  EmployeeId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  VehicleId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AutoApprove&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  EndsAt ?&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Frequency&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="475" y="656" width="395" height="258" />
+        <mxCell id="n8" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Tickets&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;DepartmentId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;EmployeeId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;FuelTypeId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK/UQ&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;RequestId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;VehicleId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="324.53280000000007" y="1001.6" width="153.37439999999998" height="208.79999999999998" />
         </mxCell>
-        <mxCell id="t9" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;FuelRequests&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  EmployeeId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  ScheduleId ?&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  VehicleId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AuthorizedQuantity&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DecidedAt ?&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DecidedBy ?&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="475" y="1019" width="395" height="281" />
+        <mxCell id="n9" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;TicketDeliveries&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;TicketId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="327.4848" y="1325.0007999999998" width="147.4704" height="95.1984" />
         </mxCell>
-        <mxCell id="t10" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;Tickets&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  EmployeeId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK/UQ  RequestId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  VehicleId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AuthorizedQuantity&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConsumedAt ?&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Digest&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="475" y="1405" width="395" height="281" />
+        <mxCell id="n10" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;TicketSettings&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="336.1232" y="162.39991999999995" width="134.1936" height="66.80016" />
         </mxCell>
-        <mxCell id="t11" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;TicketDeliveries&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TicketId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AttemptedAt&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Channel&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="475" y="1791" width="395" height="189" />
+        <mxCell id="n11" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;TicketSequences&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Scope&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="510.77240000000006" y="162.39991999999995" width="156.8952" height="66.80016" />
         </mxCell>
-        <mxCell id="t12" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;Dispatches&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  OperatorId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  StationId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TankId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TicketId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Difference&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DifferenceReason&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  IdentityConfirmed&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="910" y="160" width="395" height="258" />
+        <mxCell id="n12" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Dispatches&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;OperatorId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;StationId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;TankId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK/UQ&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;TicketId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="555.2044000000001" y="1282.3983999999998" width="138.0312" height="180.4032" />
         </mxCell>
-        <mxCell id="t13" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;InventoryMovements&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK/UQ  DispatchId ?&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  ReceiptId ?&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TankId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  BalanceAfter&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Kind&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="910" y="523" width="395" height="235" />
+        <mxCell id="n13" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;InventoryMovements&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK/UQ&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;DispatchId ?&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;ReceiptId ?&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;TankId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="850.1988" y="1534.8003999999999" width="188.0424" height="151.9992" />
         </mxCell>
-        <mxCell id="t14" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;FuelReceipts&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TankId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Invoice&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Kind&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="910" y="863" width="395" height="189" />
+        <mxCell id="n14" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;FuelReceipts&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;TankId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1005.2944" y="1325.0007999999998" width="123.8112" height="95.1984" />
         </mxCell>
-        <mxCell id="t15" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;DailyCloses&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  StationId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ClosedAt&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Day&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="910" y="1157" width="395" height="189" />
+        <mxCell id="n15" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;DailyCloses&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;StationId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="729.0304" y="1058.4008" width="114.3792" height="95.1984" />
         </mxCell>
-        <mxCell id="t16" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;DailyCloseLines&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DailyCloseId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TankId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Counted&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Difference&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Expected&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="910" y="1451" width="395" height="212" />
+        <mxCell id="n16" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;DailyCloseLines&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;DailyCloseId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;TankId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="733.556" y="1310.7988" width="149.32799999999997" height="123.60239999999999" />
         </mxCell>
-        <mxCell id="t17" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AspNetUsers · AppUser&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AccessFailedCount&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConcurrencyStamp ?&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DisplayName&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1345" y="160" width="395" height="166" />
+        <mxCell id="n17" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;AspNetUsers&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1154.8192000000001" y="1072.59992" width="124.76159999999999" height="66.80016" />
         </mxCell>
-        <mxCell id="t18" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;Sessions · LoginSession&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  UserId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ExpiresAt&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  RefreshHash&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Revoked&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1345" y="431" width="395" height="189" />
+        <mxCell id="n18" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Sessions&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;UserId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1168.6648" y="1325.0007999999998" width="97.0704" height="95.1984" />
         </mxCell>
-        <mxCell id="t19" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AuditEvents&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Action&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Entity&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1345" y="725" width="395" height="166" />
+        <mxCell id="n19" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;AuditEvents&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="707.63" y="162.39991999999995" width="117.17999999999999" height="66.80016" />
         </mxCell>
-        <mxCell id="t20" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;Notifications&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  CreatedAt&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DedupKey&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  EntityId&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1345" y="996" width="395" height="166" />
+        <mxCell id="n20" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;Notifications&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;Id&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1326.7272" y="1072.59992" width="120.9456" height="66.80016" />
         </mxCell>
-        <mxCell id="t21" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;NotificationReads&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK/FK  NotificationId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK/FK  UserId&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ReadAt&lt;/div&gt;&lt;div style=&quot;color:#64748b;font-size:10px;text-align:left;&quot;&gt;Campos seleccionados · detalle en páginas 2–5&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1345" y="1267" width="395" height="143" />
+        <mxCell id="n21" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;color:#000000;&quot;&gt;&lt;tr&gt;&lt;td colspan=&quot;2&quot; style=&quot;border-bottom:1px solid black;padding:7px;font-size:17px;font-weight:bold;&quot;&gt;NotificationReads&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK/FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;NotificationId&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;padding:7px;font-size:11px;&quot;&gt;PK/FK&lt;/td&gt;&lt;td style=&quot;padding:7px;font-size:12px;&quot;&gt;UserId&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;spacing=0;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1305.9408" y="1325.0007999999998" width="162.5184" height="95.1984" />
         </mxCell>
-        <mxCell id="r0" value="1 → 0..N · StationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t4" target="t15">
-          <mxGeometry as="geometry" relative="1" />
+        <mxCell id="e0" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.2687536444519675;exitY=0.9986515002359284;entryX=0.8001419838572046;entryY=0.0031429099648726025;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n4" target="n15">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="820.55" y="862.01" />
+              <mxPoint x="820.55" y="1051.21" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="r1" value="1 → 0..N · DailyCloseId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t15" target="t16">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r2" value="1 → 0..N · TankId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t5" target="t16">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r3" value="1 → 0..N · OperatorId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t17" target="t12">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r4" value="1 → 0..N · StationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t4" target="t12">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r5" value="1 → 0..N · TankId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t5" target="t12">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r6" value="1 → 0..N · TicketId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t10" target="t12">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r7" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t1">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r8" value="1 → 0..N · TankId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t5" target="t14">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r9" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t9">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r10" value="1 → 0..N · EmployeeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t1" target="t9">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r11" value="1 → 0..N · FuelTypeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t3" target="t9">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r12" value="0..1 → 0..N · ScheduleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t8" target="t9">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r13" value="1 → 0..N · VehicleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t2" target="t9">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r14" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t8">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r15" value="1 → 0..N · EmployeeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t1" target="t8">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r16" value="1 → 0..N · FuelTypeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t3" target="t8">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r17" value="1 → 0..N · VehicleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t2" target="t8">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r18" value="0..1 → 0..1 · DispatchId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToOne;" edge="1" parent="1" source="t12" target="t13">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r19" value="0..1 → 0..N · ReceiptId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t14" target="t13">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r20" value="1 → 0..N · TankId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t5" target="t13">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r21" value="1 → 0..N · NotificationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t20" target="t21">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r22" value="1 → 0..N · UserId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t17" target="t21">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r23" value="1 → 0..N · FuelTypeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t3" target="t5">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r24" value="1 → 0..N · StationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t4" target="t5">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r25" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t10">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r26" value="1 → 0..N · EmployeeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t1" target="t10">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r27" value="1 → 0..N · FuelTypeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t3" target="t10">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r28" value="1 → 0..1 · RequestId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToOne;" edge="1" parent="1" source="t9" target="t10">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r29" value="1 → 0..N · VehicleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t2" target="t10">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r30" value="1 → 0..N · TicketId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t10" target="t11">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r31" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t2">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r32" value="1 → 0..N · UserId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t17" target="t18">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="note" value="22 entidades de aplicación; la diapositiva 10 dice 21. El modelo físico suma 32 tablas (6 adicionales de Identity + 4 de OAuth). No incluye __EFMigrationsHistory." style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="2095" width="1720" height="65" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="page1" name="02 · Catálogos">
-    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1074">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="heading" value="TanQR | 02 · Catálogos" style="text;html=1;align=left;fontSize=28;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="20" width="1520" height="50" />
-        </mxCell>
-        <mxCell id="legend" value="PostgreSQL 17 · Esquema del proyecto verificado con BD local · 2026-09-30&lt;br&gt;PK = clave primaria · FK = clave foránea · UQ = única · ? = admite NULL · 1 / 0..1 / 0..N = cardinalidad" style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="75" width="1520" height="50" />
-        </mxCell>
-        <mxCell id="t0" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Departments&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name : varchar(150)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="160" width="345" height="167" />
-        </mxCell>
-        <mxCell id="t1" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Employees&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Email : varchar(512)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  FullName : varchar(200)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Mobile : varchar(512)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  NationalId : varchar(512)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  NationalIdHash ? : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Position : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="160" width="345" height="305" />
-        </mxCell>
-        <mxCell id="t2" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Vehicles&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  InternalCode : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Kind : varchar(80)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Make : varchar(80)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Model : varchar(80)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Odometer : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Plate : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TankCapacity : numeric(9,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Year : integer&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="160" width="345" height="328" />
-        </mxCell>
-        <mxCell id="t3" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;FuelTypes&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1195" y="160" width="345" height="167" />
-        </mxCell>
-        <mxCell id="t4" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Stations&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name : varchar(150)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="432" width="345" height="167" />
-        </mxCell>
-        <mxCell id="t5" value="&lt;div style=&quot;font-size:17px;color:#0f766e;font-weight:bold;text-align:left;&quot;&gt;Tanks&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  StationId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Balance : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Capacity : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  CriticalLevel : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="570" width="345" height="259" />
-        </mxCell>
-        <mxCell id="r7" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t1">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r23" value="1 → 0..N · FuelTypeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t3" target="t5">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r24" value="1 → 0..N · StationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t4" target="t5">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r31" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t2">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="note" value="Las tablas grises son referencias de otro dominio. Solo se dibujan FK reales. Los identificadores de actor, EntityId, TransferId y Scope sin FK no crean relaciones." style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="944" width="1520" height="65" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="page2" name="03 · Solicitudes y tickets">
-    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1576">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="heading" value="TanQR | 03 · Solicitudes y tickets" style="text;html=1;align=left;fontSize=28;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="20" width="1520" height="50" />
-        </mxCell>
-        <mxCell id="legend" value="PostgreSQL 17 · Esquema del proyecto verificado con BD local · 2026-09-30&lt;br&gt;PK = clave primaria · FK = clave foránea · UQ = única · ? = admite NULL · 1 / 0..1 / 0..N = cardinalidad" style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="75" width="1520" height="50" />
-        </mxCell>
-        <mxCell id="t0" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;TicketSettings&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  MaxActiveTicketsPerVehicle : integer&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Prefix : varchar(10)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ResetAnnually : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ValidityDays : integer&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  WarningHours : integer&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="160" width="345" height="213" />
-        </mxCell>
-        <mxCell id="t1" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;TicketSequences&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Scope ? : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Last : bigint&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="160" width="345" height="98" />
-        </mxCell>
-        <mxCell id="t2" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;FuelSchedules&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  EmployeeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  VehicleId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AutoApprove : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  EndsAt ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Frequency : varchar(10)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  HistorySize : integer&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  LastError : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  LastRunAt ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name : varchar(150)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  NextRunAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Quantity : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Rule : varchar(10)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="160" width="345" height="443" />
-        </mxCell>
-        <mxCell id="t3" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;FuelRequests&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  EmployeeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  ScheduleId ? : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  VehicleId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AuthorizedQuantity : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DecidedAt ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DecidedBy ? : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DecisionReason : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ExpiresAt ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Notes : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Origin : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  RequestedAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  RequestedBy : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Status : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1195" y="160" width="345" height="443" />
-        </mxCell>
-        <mxCell id="t4" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;Tickets&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  EmployeeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK/UQ  RequestId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  VehicleId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AuthorizedQuantity : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConsumedAt ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Digest : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ExpiresAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  IssuedAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  IssuedBy : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Number : varchar(40)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Scope : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Sequence : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  ShortCode : varchar(8)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Signature : varchar(200)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Status : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TokenCipher : varchar(200)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TokenHash : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  VoidReason : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  VoidedAt ? : timestamptz&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="478" width="345" height="581" />
-        </mxCell>
-        <mxCell id="t5" value="&lt;div style=&quot;font-size:17px;color:#2563eb;font-weight:bold;text-align:left;&quot;&gt;TicketDeliveries&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TicketId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AttemptedAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Channel : varchar(10)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Destination : varchar(254)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Detail : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Result : varchar(10)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="363" width="345" height="236" />
-        </mxCell>
-        <mxCell id="t6" value="&lt;div style=&quot;font-size:17px;color:#64748b;font-weight:bold;text-align:left;&quot;&gt;Departments&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name : varchar(150)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="708" width="345" height="167" />
-        </mxCell>
-        <mxCell id="t7" value="&lt;div style=&quot;font-size:17px;color:#64748b;font-weight:bold;text-align:left;&quot;&gt;Employees&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Email : varchar(512)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  FullName : varchar(200)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Mobile : varchar(512)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  NationalId : varchar(512)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  NationalIdHash ? : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Position : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1195" y="708" width="345" height="305" />
-        </mxCell>
-        <mxCell id="t8" value="&lt;div style=&quot;font-size:17px;color:#64748b;font-weight:bold;text-align:left;&quot;&gt;FuelTypes&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="1164" width="345" height="167" />
-        </mxCell>
-        <mxCell id="t9" value="&lt;div style=&quot;font-size:17px;color:#64748b;font-weight:bold;text-align:left;&quot;&gt;Vehicles&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  InternalCode : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Kind : varchar(80)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Make : varchar(80)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Model : varchar(80)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Odometer : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Plate : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TankCapacity : numeric(9,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Year : integer&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="704" width="345" height="328" />
-        </mxCell>
-        <mxCell id="r9" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t6" target="t3">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r10" value="1 → 0..N · EmployeeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t7" target="t3">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r11" value="1 → 0..N · FuelTypeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t8" target="t3">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r12" value="0..1 → 0..N · ScheduleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t2" target="t3">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r13" value="1 → 0..N · VehicleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t9" target="t3">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r14" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t6" target="t2">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r15" value="1 → 0..N · EmployeeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t7" target="t2">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r16" value="1 → 0..N · FuelTypeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t8" target="t2">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r17" value="1 → 0..N · VehicleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t9" target="t2">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r25" value="1 → 0..N · DepartmentId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t6" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r26" value="1 → 0..N · EmployeeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t7" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r27" value="1 → 0..N · FuelTypeId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t8" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r28" value="1 → 0..1 · RequestId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToOne;" edge="1" parent="1" source="t3" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r29" value="1 → 0..N · VehicleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t9" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r30" value="1 → 0..N · TicketId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t4" target="t5">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="note" value="Las tablas grises son referencias de otro dominio. Solo se dibujan FK reales. Los identificadores de actor, EntityId, TransferId y Scope sin FK no crean relaciones." style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="1446" width="1520" height="65" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="page3" name="04 · Inventario y despacho">
-    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1783">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="heading" value="TanQR | 04 · Inventario y despacho" style="text;html=1;align=left;fontSize=28;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="20" width="1520" height="50" />
-        </mxCell>
-        <mxCell id="legend" value="PostgreSQL 17 · Esquema del proyecto verificado con BD local · 2026-09-30&lt;br&gt;PK = clave primaria · FK = clave foránea · UQ = única · ? = admite NULL · 1 / 0..1 / 0..N = cardinalidad" style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="75" width="1520" height="50" />
-        </mxCell>
-        <mxCell id="t0" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;Dispatches&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  OperatorId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  StationId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TankId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TicketId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Difference : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DifferenceReason : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  IdentityConfirmed : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Observations : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  OccurredAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Odometer ? : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Quantity : numeric(12,3)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="160" width="345" height="328" />
-        </mxCell>
-        <mxCell id="t1" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;InventoryMovements&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK/UQ  DispatchId ? : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  ReceiptId ? : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TankId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  BalanceAfter : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Kind : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  OccurredAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Quantity : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Reason : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TransferId ? : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="160" width="345" height="305" />
-        </mxCell>
-        <mxCell id="t2" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;FuelReceipts&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TankId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Invoice : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Kind : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Quantity : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ReceivedOn : date&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  RecordedAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  SupplierName : varchar(200)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  SupplierRnc : varchar(11)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="160" width="345" height="282" />
-        </mxCell>
-        <mxCell id="t3" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;DailyCloses&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  StationId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ClosedAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Day : date&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DispatchCount : integer&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DispatchedVolume : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Notes : varchar(1000)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1195" y="160" width="345" height="236" />
-        </mxCell>
-        <mxCell id="t4" value="&lt;div style=&quot;font-size:17px;color:#b45309;font-weight:bold;text-align:left;&quot;&gt;DailyCloseLines&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DailyCloseId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  TankId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Counted : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Difference : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Expected : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Inputs : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Opening : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Outputs : numeric(12,3)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="593" width="345" height="259" />
-        </mxCell>
-        <mxCell id="t5" value="&lt;div style=&quot;font-size:17px;color:#64748b;font-weight:bold;text-align:left;&quot;&gt;AspNetUsers · AppUser&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AccessFailedCount : integer&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConcurrencyStamp ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DisplayName : varchar(150)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Email ? : varchar(256)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  EmailConfirmed : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  LockoutEnabled : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  LockoutEnd ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  NormalizedEmail ? : varchar(256)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  NormalizedUserName ? : varchar(256)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  PasswordHash ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  PhoneNumber ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  PhoneNumberConfirmed : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  SecurityStamp ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TwoFactorEnabled : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  UserName ? : varchar(256)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="570" width="345" height="443" />
-        </mxCell>
-        <mxCell id="t6" value="&lt;div style=&quot;font-size:17px;color:#64748b;font-weight:bold;text-align:left;&quot;&gt;Stations&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name : varchar(150)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="547" width="345" height="167" />
-        </mxCell>
-        <mxCell id="t7" value="&lt;div style=&quot;font-size:17px;color:#64748b;font-weight:bold;text-align:left;&quot;&gt;Tanks&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  StationId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Balance : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Capacity : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Code : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  CriticalLevel : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1195" y="501" width="345" height="259" />
-        </mxCell>
-        <mxCell id="t8" value="&lt;div style=&quot;font-size:17px;color:#64748b;font-weight:bold;text-align:left;&quot;&gt;Tickets&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  DepartmentId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  EmployeeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  FuelTypeId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK/UQ  RequestId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  VehicleId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AuthorizedQuantity : numeric(12,3)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConsumedAt ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Digest : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ExpiresAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  IssuedAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  IssuedBy : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Number : varchar(40)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Scope : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Sequence : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  ShortCode : varchar(8)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Signature : varchar(200)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Status : varchar(20)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TokenCipher : varchar(200)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TokenHash : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  VoidReason : varchar(500)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  VoidedAt ? : timestamptz&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="957" width="345" height="581" />
-        </mxCell>
-        <mxCell id="r0" value="1 → 0..N · StationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t6" target="t3">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r1" value="1 → 0..N · DailyCloseId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t3" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r2" value="1 → 0..N · TankId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t7" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r3" value="1 → 0..N · OperatorId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t5" target="t0">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r4" value="1 → 0..N · StationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t6" target="t0">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r5" value="1 → 0..N · TankId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t7" target="t0">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r6" value="1 → 0..N · TicketId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t8" target="t0">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r8" value="1 → 0..N · TankId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t7" target="t2">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r18" value="0..1 → 0..1 · DispatchId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToOne;" edge="1" parent="1" source="t0" target="t1">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r19" value="0..1 → 0..N · ReceiptId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t2" target="t1">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r20" value="1 → 0..N · TankId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t7" target="t1">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="note" value="Las tablas grises son referencias de otro dominio. Solo se dibujan FK reales. Los identificadores de actor, EntityId, TransferId y Scope sin FK no crean relaciones." style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="1653" width="1520" height="65" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="page4" name="05 · Seguridad e integraciones">
-    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1687">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="heading" value="TanQR | 05 · Seguridad e integraciones" style="text;html=1;align=left;fontSize=28;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="20" width="1520" height="50" />
-        </mxCell>
-        <mxCell id="legend" value="PostgreSQL 17 · Esquema del proyecto verificado con BD local · 2026-09-30&lt;br&gt;PK = clave primaria · FK = clave foránea · UQ = única · ? = admite NULL · 1 / 0..1 / 0..N = cardinalidad" style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="75" width="1520" height="50" />
-        </mxCell>
-        <mxCell id="t0" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AspNetUsers · AppUser&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  AccessFailedCount : integer&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Active : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConcurrencyStamp ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DisplayName : varchar(150)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Email ? : varchar(256)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  EmailConfirmed : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  LockoutEnabled : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  LockoutEnd ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  NormalizedEmail ? : varchar(256)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  NormalizedUserName ? : varchar(256)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  PasswordHash ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  PhoneNumber ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  PhoneNumberConfirmed : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  SecurityStamp ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  TwoFactorEnabled : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  UserName ? : varchar(256)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="160" width="345" height="443" />
-        </mxCell>
-        <mxCell id="t1" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;Sessions · LoginSession&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  UserId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ExpiresAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  RefreshHash : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Revoked : boolean&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  SecurityStamp : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Version : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="160" width="345" height="213" />
-        </mxCell>
-        <mxCell id="t2" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AuditEvents&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Action : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Actor : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Entity : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  EntityId : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Hash : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Ip : varchar(64)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  OccurredAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  PreviousHash : varchar(64)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="160" width="345" height="259" />
-        </mxCell>
-        <mxCell id="t3" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;Notifications&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  CreatedAt : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DedupKey : varchar(150)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  EntityId : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Kind : varchar(30)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Message : varchar(500)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1195" y="160" width="345" height="190" />
-        </mxCell>
-        <mxCell id="t4" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;NotificationReads&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK/FK  NotificationId : bigint&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK/FK  UserId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ReadAt : timestamptz&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="708" width="345" height="121" />
-        </mxCell>
-        <mxCell id="t5" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AspNetRoles&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConcurrencyStamp ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Name ? : varchar(256)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  NormalizedName ? : varchar(256)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="478" width="345" height="144" />
-        </mxCell>
-        <mxCell id="t6" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AspNetRoleClaims&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : integer&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  RoleId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ClaimType ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ClaimValue ? : text&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="524" width="345" height="144" />
-        </mxCell>
-        <mxCell id="t7" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AspNetUserClaims&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id : integer&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  UserId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ClaimType ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ClaimValue ? : text&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1195" y="455" width="345" height="144" />
-        </mxCell>
-        <mxCell id="t8" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AspNetUserLogins&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  LoginProvider ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  ProviderKey ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  UserId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ProviderDisplayName ? : text&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="934" width="345" height="144" />
-        </mxCell>
-        <mxCell id="t9" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AspNetUserRoles&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK/FK  RoleId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK/FK  UserId : uuid&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="727" width="345" height="98" />
-        </mxCell>
-        <mxCell id="t10" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;AspNetUserTokens&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK/FK  UserId : uuid&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  LoginProvider ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Name ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Value ? : text&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="773" width="345" height="144" />
-        </mxCell>
-        <mxCell id="t11" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;OpenIddictApplications&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ApplicationType ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  ClientId ? : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ClientSecret ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ClientType ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConcurrencyToken ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConsentType ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DisplayName ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DisplayNames ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  JsonWebKeySet ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Permissions ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  PostLogoutRedirectUris ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Properties ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  RedirectUris ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Requirements ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Settings ? : text&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1195" y="704" width="345" height="420" />
-        </mxCell>
-        <mxCell id="t12" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;OpenIddictAuthorizations&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  ApplicationId ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConcurrencyToken ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  CreationDate ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Properties ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Scopes ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Status ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Subject ? : varchar(400)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Type ? : varchar(50)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="1183" width="345" height="259" />
-        </mxCell>
-        <mxCell id="t13" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;OpenIddictScopes&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConcurrencyToken ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Description ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Descriptions ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DisplayName ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  DisplayNames ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;UQ  Name ? : varchar(200)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Properties ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Resources ? : text&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="425" y="930" width="345" height="259" />
-        </mxCell>
-        <mxCell id="t14" value="&lt;div style=&quot;font-size:17px;color:#7c3aed;font-weight:bold;text-align:left;&quot;&gt;OpenIddictTokens&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;PK  Id ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  ApplicationId ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;FK  AuthorizationId ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ConcurrencyToken ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  CreationDate ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ExpirationDate ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Payload ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Properties ? : text&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  RedemptionDate ? : timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  ReferenceId ? : varchar(100)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Status ? : varchar(50)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Subject ? : varchar(400)&lt;/div&gt;&lt;div style=&quot;font-size:12px;line-height:23px;text-align:left;&quot;&gt;·  Type ? : varchar(150)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#faf5ff;strokeColor=#7c3aed;strokeWidth=1.5;align=left;verticalAlign=top;spacing=12;fontFamily=Arial;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="810" y="1022" width="345" height="351" />
-        </mxCell>
-        <mxCell id="r21" value="1 → 0..N · NotificationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t3" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r22" value="1 → 0..N · UserId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r32" value="1 → 0..N · UserId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t1">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r33" value="1 → 0..N · RoleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t5" target="t6">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r34" value="1 → 0..N · UserId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t7">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r35" value="1 → 0..N · UserId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t8">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r36" value="1 → 0..N · RoleId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t5" target="t9">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r37" value="1 → 0..N · UserId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t9">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r38" value="1 → 0..N · UserId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERone;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t0" target="t10">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r39" value="0..1 → 0..N · ApplicationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t11" target="t12">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r40" value="0..1 → 0..N · ApplicationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t11" target="t14">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="r41" value="0..1 → 0..N · AuthorizationId" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=ERone;startArrow=ERzeroToOne;strokeColor=#94a3b8;fontColor=#334155;fontSize=10;labelBackgroundColor=#ffffff;endArrow=ERzeroToMany;" edge="1" parent="1" source="t12" target="t14">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="note" value="Las tablas grises son referencias de otro dominio. Solo se dibujan FK reales. Los identificadores de actor, EntityId, TransferId y Scope sin FK no crean relaciones." style="text;html=1;align=left;fontSize=13;fontColor=#475569;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="40" y="1557" width="1520" height="65" />
+        <mxCell id="label0tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="796.09" y="869.64" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label0head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="813.0" y="1033.57" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.5197588372711125;exitY=0.9974873527286173;entryX=0.36780777884924454;entryY=0.0026795596202003635;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n15" target="n16">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="788.48" y="1156.86" />
+              <mxPoint x="788.48" y="1303.65" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="764.03" y="1164.48" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label1head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="780.93" y="1286.01" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.0026248529885209747;exitY=0.9595380024983321;entryX=0.9112423657987784;entryY=0.002194132152772988;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n5" target="n16">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="880.16" y="1162.8" />
+              <mxPoint x="869.63" y="1162.8" />
+              <mxPoint x="869.63" y="1303.58" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="849.54" y="1147.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label2head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="862.09" y="1285.94" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.05595311377859709;exitY=0.9974538983140145;entryX=0.9991625081865543;entryY=0.07983006953313547;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n17" target="n12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1161.76" y="1142.73" />
+              <mxPoint x="1161.76" y="1296.8" />
+              <mxPoint x="700.6" y="1296.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1137.3" y="1150.36" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label3head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="695.24" y="1298.25" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.0004749543855686391;exitY=0.4940119903904425;entryX=0.8815079489274882;entryY=0.0002860259684972752;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n4" target="n12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="794.23" y="824.8" />
+              <mxPoint x="676.88" y="824.8" />
+              <mxPoint x="676.88" y="1274.96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="763.6" y="809.3499999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label4head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="669.33" y="1257.32" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.000982266637757075;exitY=0.9271761713364777;entryX=0.9407699128892588;entryY=0.0008403398609345292;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n5" target="n12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="879.96" y="1158.8" />
+              <mxPoint x="685.06" y="1158.8" />
+              <mxPoint x="685.06" y="1275.06" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="849.33" y="1143.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label5head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="677.51" y="1257.42" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToOne;startSize=10;endSize=10;exitX=0.9984534576826378;exitY=0.8965517241379308;entryX=0.32228655550339325;entryY=0.0010066340286653272;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n8" target="n12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="481.17" y="1188.8" />
+              <mxPoint x="599.69" y="1188.8" />
+              <mxPoint x="599.69" y="1275.8799999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="479.79" y="1190.25" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label6head" value="0..1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="592.14" y="1257.46" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.7199026227550408;exitY=0.9999988023980794;entryX=0.0019757318241594916;entryY=0.6680700515975058;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n0" target="n1">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="262.03" y="232.69000000000005" />
+              <mxPoint x="262.03" y="364.79999999999995" />
+              <mxPoint x="405.78" y="364.79999999999995" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label7tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="237.58" y="240.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label7head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="379.14" y="349.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.9991819919973188;exitY=0.8867238823841596;entryX=0.5000000000000004;entryY=0.0012521218844023813;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n5" target="n14">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1008.5" y="1153.8" />
+              <mxPoint x="1067.22" y="1153.8" />
+              <mxPoint x="1067.22" y="1317.6399999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label8tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1007.12" y="1155.25" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label8head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1059.7" y="1300.0" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.48039659573351184;exitY=0.9985017999956879;entryX=0.0030915442248524417;entryY=0.3352490421455939;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n0" target="n7">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="232.83" y="232.55999999999995" />
+              <mxPoint x="232.83" y="790.8" />
+              <mxPoint x="305.94" y="790.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label9tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208.38" y="240.20000000000005" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label9head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="279.3" y="775.3499999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.18831640273983988;exitY=0.9979075278576119;entryX=0.9321913365349709;entryY=0.0021072796934868514;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n1" target="n7">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="438.32" y="399.72" />
+              <mxPoint x="438.32" y="713.75" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label10tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="413.87" y="407.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label10head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="430.77" y="696.1099999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.16017382172693156;exitY=0.9999988023980794;entryX=0.9994376305500509;entryY=0.1724137931034483;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n3" target="n7">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="660.53" y="385.69000000000005" />
+              <mxPoint x="660.53" y="756.8" />
+              <mxPoint x="454.84" y="756.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label11tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="636.08" y="393.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label11head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="449.48" y="758.25" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.57885155036063;exitY=0.998328189300412;entryX=0.43215860603788403;entryY=0.0008620689655170019;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n6" target="n7">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="371.1" y="655.19" />
+              <mxPoint x="371.1" y="713.49" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label12tail" value="0..1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="346.65" y="659.5999999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label12head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="363.56" y="695.8499999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e13" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.6666651789167992;exitY=0.9958066522126426;entryX=0.0004135944631898689;entryY=0.6657088122605365;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n2" target="n7">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="129.62" y="399.46000000000004" />
+              <mxPoint x="129.62" y="859.8" />
+              <mxPoint x="305.58" y="859.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label13tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="105.17" y="407.0999999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label13head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="278.94" y="844.3499999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e14" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.9989435487575214;exitY=0.5;entryX=0.228802847932466;entryY=0.0005631829147159023;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n0" target="n6">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="299.55" y="195.79999999999995" />
+              <mxPoint x="322.8" y="195.79999999999995" />
+              <mxPoint x="322.8" y="460.97" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label14tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298.18" y="197.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label14head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="315.26" y="443.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e15" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.06022113914031855;exitY=0.996857090035126;entryX=0.9412208075326423;entryY=8.869022278648205e-06;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n1" target="n6">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="421.1" y="399.6399999999999" />
+              <mxPoint x="421.1" y="460.95000000000005" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label15tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="396.65" y="407.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label15head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="413.56" y="443.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e16" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.08004184887384197;exitY=0.9985017999956879;entryX=0.9990549409772951;entryY=0.5011086277848732;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n3" target="n6">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="652.35" y="385.5799999999999" />
+              <mxPoint x="652.35" y="558.8" />
+              <mxPoint x="436.56" y="558.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label16tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="627.9" y="393.20000000000005" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label16head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="431.21" y="560.3" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e17" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.998939234344408;exitY=0.3319299484024941;entryX=0.13234015167327629;entryY=0.00167181069958915;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n2" target="n6">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="177.79" y="332.79999999999995" />
+              <mxPoint x="309.49" y="332.79999999999995" />
+              <mxPoint x="309.49" y="461.22" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label17tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="176.42" y="334.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label17head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="301.94" y="443.5999999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e18" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERzeroToOne;endArrow=ERzeroToOne;startSize=10;endSize=10;exitX=0.9983655869107847;exitY=0.9223871860366122;entryX=0.08690167749401177;entryY=0.0014447444460242403;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n12" target="n13">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="699.71" y="1448.8" />
+              <mxPoint x="866.54" y="1448.8" />
+              <mxPoint x="866.54" y="1528.32" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label18tail" value="0..1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="695.13" y="1450.25" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label18head" value="0..1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="858.99" y="1509.8899999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e19" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.1330703522783075;exitY=0.9973823089463689;entryX=0.9124069890620413;entryY=0.0009184258864533527;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n14" target="n13">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1021.77" y="1426.65" />
+              <mxPoint x="1021.77" y="1527.46" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label19tail" value="0..1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="997.32" y="1431.07" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label19head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1014.23" y="1509.82" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e20" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.49999999999999983;exitY=0.9987767227820817;entryX=0.5000000000000001;entryY=0.0022342222853805713;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n5" target="n13">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="944.22" y="1171.15" />
+              <mxPoint x="944.22" y="1527.6599999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label20tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="919.76" y="1178.77" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label20head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="936.67" y="1510.01" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e21" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.5000000000000001;exitY=0.9974538983140145;entryX=0.4999999999999997;entryY=0.004823610480850909;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n20" target="n21">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1387.22" y="1142.73" />
+              <mxPoint x="1387.22" y="1317.97" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label21tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1362.8" y="1150.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label21head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1379.7" y="1300.33" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e22" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.998550836154714;exitY=0.4970059951952187;entryX=0.06435702049737142;entryY=0.0021975159246398804;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n17" target="n21">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1282.94" y="1105.8" />
+              <mxPoint x="1316.35" y="1105.8" />
+              <mxPoint x="1316.35" y="1317.72" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label22tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1281.6" y="1107.25" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label22head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1308.8" y="1300.08" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e23" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.9155499130107674;exitY=0.9955077951909084;entryX=7.88441448365103e-05;entryY=0.07767810333779794;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n3" target="n5">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="737.64" y="385.3599999999999" />
+              <mxPoint x="737.64" y="1053.8" />
+              <mxPoint x="875.87" y="1053.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label23tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="713.19" y="393.0" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label23head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="849.23" y="1038.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e24" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.6916276357617133;exitY=0.9938610925482814;entryX=0.003692534116517836;entryY=0.03722581438547986;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n4" target="n5">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="856.52" y="861.6899999999999" />
+              <mxPoint x="856.52" y="1048.8" />
+              <mxPoint x="876.3" y="1048.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label24tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="832.07" y="869.3199999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label24head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="849.66" y="1033.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e25" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.24089056871198244;exitY=0.9970047975932999;entryX=4.694394892468886e-05;entryY=0.3314176245210725;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n0" target="n8">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="203.63" y="232.52999999999997" />
+              <mxPoint x="203.63" y="1070.8" />
+              <mxPoint x="317.06" y="1070.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label25tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="179.18" y="240.20000000000005" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label25head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="290.42" y="1055.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e26" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.36944994911895446;exitY=0.9979075278576119;entryX=0.900653564088922;entryY=0.0010057471264364114;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n1" target="n8">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="462.67" y="399.66999999999985" />
+              <mxPoint x="462.67" y="994.3299999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label26tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="438.22" y="407.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label26head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="455.12" y="976.6899999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e27" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.2402078337330137;exitY=0.9940107927885202;entryX=0.9997574562638873;entryY=0.1015325670498081;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n3" target="n8">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="668.7" y="385.26" />
+              <mxPoint x="668.7" y="1022.8" />
+              <mxPoint x="485.35" y="1022.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label27tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="644.25" y="392.89999999999986" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label27head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="479.99" y="1024.25" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e28" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToOne;startSize=10;endSize=10;exitX=0.5428471961865995;exitY=0.9988505747126435;entryX=0.4006353081087845;entryY=0.0019636015325668974;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n7" target="n8">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="385.98" y="932.8599999999999" />
+              <mxPoint x="385.98" y="995.31" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label28tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="361.53" y="940.49" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label28head" value="0..1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="378.43" y="976.88" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e29" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.333327382333863;exitY=0.9989579656800953;entryX=0.0005685433814244026;entryY=0.6666666666666664;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n2" target="n8">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="84.81" y="399.77" />
+              <mxPoint x="84.81" y="1140.8" />
+              <mxPoint x="317.14" y="1140.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label29tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60.35900000000001" y="407.39999999999986" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label29head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="290.5" y="1125.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e30" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.49999999999999983;exitY=0.9991379310344829;entryX=0.5000000000000001;entryY=0.002092472142389146;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n8" target="n9">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="401.22" y="1213.72" />
+              <mxPoint x="401.22" y="1317.71" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label30tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="376.76" y="1221.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label30head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="393.67" y="1300.07" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e31" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.002368813034377391;exitY=0.5;entryX=0.49934539005826034;entryY=-8.403502578960049e-06;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n0" target="n2">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="171.05" y="195.79999999999995" />
+              <mxPoint x="107.13" y="195.79999999999995" />
+              <mxPoint x="107.13" y="293.74" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label31tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="140.42000000000002" y="180.29999999999995" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label31head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="99.581" y="276.0999999999999" width="32" height="14" />
+        </mxCell>
+        <mxCell id="e32" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERone;endArrow=ERzeroToMany;startSize=10;endSize=10;exitX=0.49999999999999933;exitY=0.9974538983140145;entryX=0.5000000000000003;entryY=0.004823610480850909;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="n17" target="n18">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1217.22" y="1142.73" />
+              <mxPoint x="1217.22" y="1317.97" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label32tail" value="1" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1192.8" y="1150.35" width="32" height="14" />
+        </mxCell>
+        <mxCell id="label32head" value="0..N" style="text;html=1;fontColor=#000000;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1209.7" y="1300.33" width="32" height="14" />
         </mxCell>
       </root>
     </mxGraphModel>
