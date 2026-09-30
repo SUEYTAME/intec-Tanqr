@@ -47,6 +47,14 @@ el login de la aplicación TanQR tienen permisos separados. El compañero debe i
 sesión en el portal con su cuenta INTEC y abrir el grupo de recursos; su acceso desde
 su propia sesión todavía no fue comprobado.
 
+La misma autorización se extendió a un segundo compañero el 2026-09-30,
+UPN `1113684@est.intec.edu.do`, object ID `20543572-1fd6-48ad-b56c-9393445e5b1b`.
+Se verificaron Owner del grupo (`e92f9a19-684d-4f74-afde-501fe26d7072`),
+Key Vault Secrets Officer (`74ce9c27-7c2a-4d1b-989b-604d710597d6`),
+Storage Blob Data Contributor (`9f2d3930-fb50-4249-bdde-60f192cfe9f3`)
+y propiedad de la misma app y service principal SMTP mediante lectura posterior.
+Alcance y límites idénticos al primer compañero; entrada desde su sesión pendiente.
+
 ## Recursos
 
 | Recurso | Nombre | Para qué |
