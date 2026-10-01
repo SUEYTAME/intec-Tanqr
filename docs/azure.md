@@ -208,3 +208,11 @@ ambas en Key Vault. Mensaje con datos de ejemplo de Twilio, sin datos del ticket
 detalle DEMO Trial explícito. Pasada la fecha de República Dominicana, Failed sin HTTP.
 Prueba directa y aprobación local COM-2026-000004 delivered; usuario confirmó la
 recepción de la prueba inicial. RF-09 personalizado sigue abierto. ADR-020.
+
+## Extensión SMS de presentación — 2026-10-01
+
+Por petición del usuario, TWILIO_TRIAL_UNTIL=2026-10-01 en .env, Key Vault y VM.
+Vence 2026-10-02 00:00:00, hora de República Dominicana. Imagen Azure 0.4.0-4db7a30,
+RestartCount=0, health ready y prueba SMS desde Azure delivered sin error.
+Backend 88/88, build frontend correcto y local reiniciado. Continúa la plantilla
+genérica sms_order_confirmation, sin datos del ticket. RF-09 completo permanece abierto.

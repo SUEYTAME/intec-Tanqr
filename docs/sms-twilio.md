@@ -1,6 +1,6 @@
 # SMS con Twilio — RF-09
 
-Actualizado: 2026-09-30.
+Actualizado: 2026-10-01.
 
 ## Modo de presentación autorizado para hoy
 
@@ -82,3 +82,11 @@ sms_order_confirmation y vencimiento 2026-09-30 presentes. SMS desde VM
 SM212521fbe413fb8af2153057589f55fc: delivered sin error. Salud ready.
 Logs ignorados artifacts/sms-trial-azure-runtime.log. Aprobación probada en local;
 no se probó aprobación autenticada Azure, pendiente del acceso actual (bootstrap 401).
+
+## Extensión SMS de presentación — 2026-10-01
+
+Por petición del usuario, TWILIO_TRIAL_UNTIL=2026-10-01 en .env, Key Vault y VM.
+Vence 2026-10-02 00:00:00, hora de República Dominicana. Imagen Azure 0.4.0-4db7a30,
+RestartCount=0, health ready y prueba SMS desde Azure delivered sin error.
+Backend 88/88, build frontend correcto y local reiniciado. Continúa la plantilla
+genérica sms_order_confirmation, sin datos del ticket. RF-09 completo permanece abierto.
